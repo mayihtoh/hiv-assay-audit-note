@@ -23,5 +23,4 @@ Open to **unpaid conceptual collaboration** (literature/audit memos, endpoint fr
 
 
 ## Contact
-Questions, critiques, or unpaid collaboration inquiries are welcome via **GitHub Issues** on this repository, or by email at mayihtoh@gmail.com.
-.
+Questions, critiques, or unpaid collaboration inquiries are welcome via **GitHub Issues** on this repository, or by email at mayihtoh@gmail.com
