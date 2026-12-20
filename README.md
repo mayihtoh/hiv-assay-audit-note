@@ -19,4 +19,9 @@ These are bounded conceptual frameworks intended for stress-testing by wet-lab g
 - Viral escape entropy
 
 ## 3. Collaboration Boundary
-Open to **unpaid conceptual collaboration** (literature/audit memos, endpoint framing, or critique) with accredited labs or researchers who have the wet-lab and institutional capacity to evaluate these hypotheses independently.
+Open to **unpaid conceptual collaboration** (literature/audit memos, endpoint framing, or critique) with accredited labs or researchers who have the wet-lab and institutional capacity to evaluate these hypotheses independently
+
+
+## Contact
+Questions, critiques, or unpaid collaboration inquiries are welcome via **GitHub Issues** on this repository, or by email at mayihtoh@gmail.com.
+.
